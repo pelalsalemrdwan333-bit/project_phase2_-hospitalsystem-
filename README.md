@@ -108,4 +108,4 @@ It shows how information can be inferred automatically instead of being entered 
 
 **Project:** Smart Hospital Assistant  
 **Domain:** Healthcare / Medical Ontology  
-**Developed Using:** Protégé, OWL, HermiT, SPARQL, and Python
+**Developed Using:** Protégé, OWL, HermiT,
