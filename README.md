@@ -93,17 +93,8 @@ These classifications are inferred automatically based on the defined ontology r
 5. Open the **Individuals** tab.
 6. Select any doctor to view their inferred classifications and relationships.
 
-**Note:** Inferred information appears highlighted in yellow in Protégé, indicating that it was derived by the reasoner rather than explicitly asserted.
 
-## 8. Try It Yourself
 
-You can test the automatic inference functionality by adding a new doctor:
-
-1. Create a new individual under the `Doctor` class.
-2. Assign the relationship `worksIn` to `Dept_Neurology`.
-3. Do not manually assign any specialty to the doctor.
-4. Run the HermiT reasoner again.
-5. Check the doctor's inferred classification.
 
 The system should automatically classify the doctor as a **Neurologist** based on the department's specialty.
 
