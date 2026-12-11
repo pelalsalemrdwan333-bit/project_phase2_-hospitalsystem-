@@ -1,0 +1,37 @@
+# ===== SPARQL queries — run in Protégé: Window > Tabs > SPARQL Query =====
+# (Start the reasoner first: Reasoner > HermiT > Start reasoner)
+PREFIX : <http://www.semanticweb.org/smarthospital#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+# 1) Specialty of every doctor (inferred from their department)
+SELECT ?doctor ?specialty WHERE {
+  ?doctor a :Doctor ; :hasSpecialty ?specialty .
+}
+
+# 2) All cardiologists
+SELECT ?doctor ?name WHERE {
+  ?doctor a :Cardiologist ; :fullName ?name .
+}
+
+# 3) All departments and their inferred classification
+SELECT ?dept ?class WHERE {
+  ?dept :departmentSpecialty ?s ; a ?class .
+  FILTER(?class != :Department)
+}
+
+# 4) Department heads
+SELECT ?doctor ?dept WHERE {
+  ?doctor a :DepartmentHead ; :headOf ?dept .
+}
+
+# 5) Senior doctors (15+ years of experience)
+SELECT ?name ?years WHERE {
+  ?d a :SeniorDoctor ; :fullName ?name ; :yearsOfExperience ?years .
+}
+ORDER BY DESC(?years)
+
+# 6) Patients, their doctors, and the doctors' specialties
+SELECT ?patient ?doctor ?specialty WHERE {
+  ?patient :treatedBy ?doctor .
+  ?doctor :hasSpecialty ?specialty .
+}
