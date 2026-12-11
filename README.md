@@ -20,25 +20,12 @@ Instead of manually assigning a specialty to every doctor, we simply specify the
 
 This means we do not need to manually assign `hasSpecialty = Cardiology` to Dr. Ahmed.
 
-## 3. Project Files
-
-The project contains the following files:
-
-| File | Description |
-|---|---|
-| `SmartHospital.owl` | The main ontology file containing classes, properties, individuals, and logical rules. |
-| `queries.sparql` | A collection of SPARQL queries for retrieving information from the ontology. |
-| `test_reasoner.py` | An optional Python script for testing the reasoning functionality outside Protégé. |
 
 ## 4. Technologies Used
 
 - **Protégé:** For creating and managing the ontology.
 - **OWL:** For representing knowledge and relationships.
 - **HermiT Reasoner:** For performing automatic logical inference.
-- **SPARQL:** For querying the ontology.
-- **Python:** For optional automated testing.
-
-## 5. Ontology Structure
 
 ### Classes
 
