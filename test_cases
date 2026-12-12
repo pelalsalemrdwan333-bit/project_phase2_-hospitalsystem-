@@ -1,0 +1,31 @@
+## 9. Test Cases
+
+The following test cases demonstrate how the Smart Hospital Assistant ontology uses the HermiT reasoner to automatically infer classifications and relationships.
+
+| Test Case | Input / Action | Expected Result |
+|---|---|---|
+| TC-01: Cardiologist Classification | Assign Dr_Ahmed to Dept_Cardiology. | Dr_Ahmed is automatically classified as a Cardiologist. |
+| TC-02: Neurologist Classification | Assign Dr_Omar to Dept_Neurology. | Dr_Omar is automatically classified as a Neurologist. |
+| TC-03: Specialty Inference | Assign a doctor to a department without manually specifying a specialty. | The reasoner infers the doctor's specialty automatically. |
+| TC-04: Senior Doctor Classification | Set a doctor's years of experience to 15 or more. | The doctor is classified as a SeniorDoctor. |
+| TC-05: Department Head Classification | Assign a doctor as the head of a department. | The doctor is classified as a DepartmentHead. |
+| TC-06: Nurse Classification | Create an individual under the Nurse class. | The individual is recognized as a Nurse. |
+| TC-07: Patient Classification | Create an individual under the Patient class. | The individual is recognized as a Patient. |
+| TC-08: Reasoner Validation | Start the HermiT reasoner. | The ontology is classified and inferred information is displayed without logical inconsistencies. |
+
+### Test Execution
+
+To execute these test cases:
+
+1. Open `SmartHospital.owl` in Protégé.
+2. Create or select the required individuals.
+3. Add the required object property or data property assertions.
+4. Start the HermiT reasoner.
+5. Check the inferred class memberships and relationships.
+6. Compare the actual results with the expected results.
+
+### Expected Outcome
+
+All test cases should produce the expected classifications and inferences according to the ontology rules.
+
+The tests demonstrate that the system can automatically classify doctors, identify senior doctors, and recognize department heads without requiring every classification to be entered manually.
